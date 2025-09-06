@@ -1,0 +1,15 @@
+# VSCode settings and extensions
+.vscode/
+*.sqlite
+*.json
+*.node
+*.pyd
+
+# Python-related cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Conda environments
+*.conda
+
